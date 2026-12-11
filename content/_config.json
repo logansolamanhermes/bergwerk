@@ -97,6 +97,27 @@
       "slug": "09-digital-social",
       "href": "09-digital-social.html",
       "group": "Production"
+    },
+    {
+      "num": "10",
+      "title": "Module 2 · Factory Sourcing Matrix",
+      "slug": "10-factory-sourcing",
+      "href": "10-factory-sourcing.html",
+      "group": "Launch Package"
+    },
+    {
+      "num": "11",
+      "title": "Module 3 · Launch Budget & Projection",
+      "slug": "11-launch-budget",
+      "href": "11-launch-budget.html",
+      "group": "Launch Package"
+    },
+    {
+      "num": "12",
+      "title": "Module 4 · Go-To-Market Roadmap",
+      "slug": "12-gtm-roadmap",
+      "href": "12-gtm-roadmap.html",
+      "group": "Launch Package"
     }
   ]
 }

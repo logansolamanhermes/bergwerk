@@ -23,6 +23,9 @@ index.html              00 Overview & Contents
 07-motion-broadcast.html 07 Motion & Broadcast
 08-apparel-labeling.html 08 Apparel & Labeling
 09-digital-social.html  09 Digital, Social & Co-Branding
+10-factory-sourcing.html  10 Module 2 · Factory Sourcing Matrix (China & Vietnam)
+11-launch-budget.html     11 Module 3 · Launch Budget & Financial Projection
+12-gtm-roadmap.html       12 Module 4 · Go-To-Market Execution Roadmap
 
 content/                Markdown — the source of truth
   _config.json          title, mantra, nav order, groups, links

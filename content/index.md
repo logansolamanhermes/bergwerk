@@ -7,11 +7,11 @@ file: index.md
 
 This document is the system of record for the BERGWERK® identity. It is ordered philosophy first, then the mark, then the devices that organise information, then type, colour, image, motion, and the physical object. Anything that appears below the fold of this page is a rule, not a suggestion.
 
-<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>10 SECTIONS</span></div>
+<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>13 SECTIONS</span></div>
 
 ## SYSTEM ARCHITECTURE
 
-Nine sections, each one answerable to a single question. The tenth entry is this page, which is the index that the other nine hang from.
+Twelve sections, each one answerable to a single question. The thirteenth entry is this page, which is the index that the other twelve hang from. Sections 01–09 are the Brand Identity & Verbal Architecture; Modules 2–4 are the launch package that takes the identity to market.
 
 - **01 · Brand Mission & Behavior** — purpose, archetype, three behaviours
 - **02 · Logo & The Cross-Peak Portal** — the portal, lockup, mantra integration, misuse
@@ -22,6 +22,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 - **07 · Motion & Broadcast** — X-axis friction, Z-depth framing
 - **08 · Apparel & Labeling** — main garment, tagless, hem applications
 - **09 · Digital, Social & Co-Branding** — paid content, disclosure banners
+- **10 · Module 2 · Factory Sourcing Matrix** — China & Vietnam OEM/ODM, six verified factories
+- **11 · Module 3 · Launch Budget & Projection** — $150,000 seed, unit economics, Q1–Q4 P&L
+- **12 · Module 4 · Go-To-Market Roadmap** — 90-day checklist from tech pack to Q1 drop
 
 | § | Section | Governs |
 | --- | --- | --- |
@@ -34,6 +37,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 | 07 | Motion & Broadcast | X-axis friction, Z-depth framing |
 | 08 | Apparel & Labeling | Main garment, tagless, hem applications |
 | 09 | Digital, Social & Co-Branding | Paid content, disclosure banners |
+| 10 | Module 2 · Factory Sourcing Matrix | China & Vietnam OEM/ODM, six verified factories |
+| 11 | Module 3 · Launch Budget & Projection | $150,000 seed, unit economics, Q1–Q4 P&L |
+| 12 | Module 4 · Go-To-Market Roadmap | 90-day checklist, tech pack to Q1 drop |
 
 > **System architecture:** *Grid-based broadcast and apparel standards. One clear rule per image; each image labelled with its Fig number.*
 > **Mantra:** *ALPINE.*
@@ -69,6 +75,14 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 | Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | done |
 | Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | done |
 | Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | done |
+
+## LAUNCH PACKAGE
+
+Module 1 is the identity itself — the ten sections above are the Brand Identity & Verbal Architecture: thesis and mantra (§01), portal icon and lockup with 0.5X clear-space (§02), colour volume Low 90/10, Medium 60/30/10, High 80/20 (§05), typography (§04) and labeling/packaging (§08). The launch package builds on it without duplicating it:
+
+- **Module 2 (§10)** — China & Vietnam OEM/ODM Factory Sourcing Matrix: six verified manufacturers, three per country, matched to the brand's technical requirements, with MOQ, FOB, lead times and a sourcing strategy.
+- **Module 3 (§11)** — 1-Year Launch Budget & Q1–Q4 Financial Projection on $150,000 seed: hero-SKU unit economics, capital allocation, and a mathematically consistent quarterly P&L.
+- **Module 4 (§12)** — Go-To-Market Execution Roadmap: a 90-day checklist from tech packs to the Q1 drop.
 
 ## CHANGE LOG
 
